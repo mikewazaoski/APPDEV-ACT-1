@@ -18,5 +18,4 @@ const CustomButton = ({ containerStyle, textStyle, label, onPress }) => {
   );
 };
 
-export default CustomButton; 
-Write to Patrick Ezquer
+export default CustomButton;

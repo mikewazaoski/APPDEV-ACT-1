@@ -1,12 +1,12 @@
 import React from 'react';
 import { View } from 'react-native';
 
-import HomeScreen from './src/navigations';
+import AppNav from './src/navigations';
 
 const App = () => {
   return (
     <View style={{ flex: 1 }}>
-      <HomeScreen />
+      <AppNav />
     </View>
   );
 };

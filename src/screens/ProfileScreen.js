@@ -1,29 +1,25 @@
-import React from 'react';
-import { View, Text, StyleSheet, Button } from 'react-native';
-
-const ProfileScreen = ({ navigation }) => {
-	return (
-		<View style={styles.container}>
-			<Text style={styles.title}>Welcome to the Profile Screen!</Text>
-			<View style={{margin: 20}}>
-				<Button title="Go to Home Screen" onPress={() => navigation.navigate('Home')} color="#007AFF" />
-			</View>
-		</View>
-	);
+import { Image, Text, View } from 'react-native';
+import { IMG } from '../utils';
+const ProfileScreen = () => {
+  return (
+    <View
+      style={{
+        flex: 1,
+        alignItems: 'center',
+        justifyContent: 'center',
+        borderWidth: 3,
+        borderColor: 'blue',
+      }}
+    >
+      <Image
+        source={{
+          uri: IMG.LOGO,
+        }}
+        style={{ width: 200, height: 200 }}
+      />
+      <Text style={{ fontSize: 40 }}>ProfileScreen</Text>
+    </View>
+  );
 };
-
-const styles = StyleSheet.create({
-	container: {
-		flex: 1,
-		justifyContent: 'center',
-		alignItems: 'center',
-		backgroundColor: '#fff',
-	},
-	title: {
-		fontSize: 24,
-		fontWeight: 'bold',
-		color: '#333',
-	},
-});
 
 export default ProfileScreen;
